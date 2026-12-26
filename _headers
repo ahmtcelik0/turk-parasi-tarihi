@@ -1,0 +1,15 @@
+# Arama motorları bu siteyi dizine almasın; dizinde yalnızca celik.dev olsun
+# sha256: index.html başındaki koyu mod betiği; o satır değişirse özet de değişir
+# cloudflareinsights: Cloudflare'ın çerezsiz ziyaretçi sayacı
+/*
+  X-Robots-Tag: noindex
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com 'sha256-RGLnrLwcrcipe70ga8REcWLRWh3YXphn/rC+J9Jc2ws='; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'self' https://cloudflareinsights.com; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
+/img/*
+  Cache-Control: public, max-age=604800
+/font/*
+  Cache-Control: public, max-age=31536000, immutable

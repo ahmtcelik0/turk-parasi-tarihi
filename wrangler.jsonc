@@ -1,0 +1,6 @@
+{
+  "name": "turk-parasi-tarihi",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." },
+  "routes": [{ "pattern": "turk-parasi-tarihi.celik.dev", "custom_domain": true }]
+}

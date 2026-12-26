@@ -1,0 +1,10 @@
+.git
+.gitignore
+.assetsignore
+.wrangler
+wrangler.jsonc
+bump.sh
+README.md
+CLAUDE.md
+.claude
+_kaynak

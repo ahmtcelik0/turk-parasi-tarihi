@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem("color-scheme")??"light dark"}catch{}</script>
+<title>Türk Parasının Tarihi</title>
+<meta name="description" content="Bugünkü liradan Göktürk bronzuna, Türk devletlerinin paraları tek bir zaman çizgisinde.">
+<link rel="icon" href="simge.svg" type="image/svg+xml">
+<link rel="preload" href="font/sofiasansextracondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1798284543">
+</head>
+<body>
+<a class="atla" href="#icerik">Paralara geç</a>
+<header id="ust">
+  <div class="arac">
+    <label class="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg><input id="ara" type="search" placeholder="Devlet, hükümdar ya da yıl ara" aria-label="Para ara" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
+    <button type="button" id="tema" aria-label="Koyu moda geç"><svg class="ay" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.700 8.700z"/></svg><svg class="gunes" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.600"/><path d="M10 1.800v1.700M10 16.500v1.700M1.800 10h1.700M16.500 10h1.700M4.200 4.200l1.200 1.200M14.600 14.600l1.200 1.200M4.200 15.800l1.200-1.200M14.600 5.400l1.200-1.200"/></svg></button>
+  </div>
+  <div class="suzgec">
+    <select id="devlet" aria-label="Devlet seç"><option value="">Bütün devletler</option></select>
+    <label><input type="checkbox" id="diger" checked>Diğer Türk devletleri</label>
+    <label><input type="checkbox" id="hatira" checked>Hatıra paralar</label>
+    <output id="sayi"></output>
+  </div>
+  <div class="serit">
+    <nav id="yuzyillar" aria-label="Yüzyıllar"></nav>
+    <button type="button" id="suz" aria-expanded="false" aria-controls="ara devlet diger hatira"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.500h14M6 10h8M8.500 14.500h3"/></svg>Süz</button>
+  </div>
+</header>
+<section id="giris">
+  <h1>Türk Parasının Tarihi</h1>
+  <p id="ozet"></p>
+  <h2>Bugün cebimizde</h2>
+  <div id="cep"></div>
+</section>
+<p id="sonuc" role="status"></p>
+<main id="icerik" tabindex="-1"></main>
+<footer><p>Fotoğraflar: CNG, World Coin Gallery, banknote.ws, Darphane, Özbekistan Merkez Bankası, CoinWeek, Wikimedia Commons, qarakhanid.com ve Türkiye Today. Cumhuriyet madeni paralarının çıkış yılları Darphane'den, ekmek fiyatları TÜİK'ten, akçe ve kuruş ağırlıkları Şevket Pamuk'tan alındı.</p></footer>
+<dialog id="para" aria-labelledby="pdevlet"></dialog>
+<noscript><p style="padding:2rem">Bu site paraları göstermek için JavaScript kullanır.</p></noscript>
+<script src="data.js?v=1798284543"></script>
+<script src="app.js?v=1798284543"></script>
+</body>
+</html>

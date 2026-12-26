@@ -1,0 +1,6 @@
+_kaynak/
+CLAUDE.md
+.claude/
+.wrangler/
+node_modules/
+.env*
