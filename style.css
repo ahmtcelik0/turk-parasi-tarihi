@@ -5,9 +5,9 @@
 /* Tek zemin, tek vurgu rengi: renk paralardan gelsin. */
 :root{
   color-scheme:light dark;
-  --zemin:light-dark(#EDF1EF,#14231F); --yuzey:light-dark(#FFFFFF,#1D312B); --yazi:light-dark(#14231F,#E9F0ED);
-  --soluk:light-dark(#4C5F59,#A3B7B0); --cizgi:light-dark(#CBD5D1,#31483F); --vurgu:light-dark(#1A6352,#7FCDB6);
-  --golge:light-dark(rgb(20 35 31/.32),rgb(0 0 0/.55));
+  --zemin:light-dark(#F1F3F5,#111419); --yuzey:light-dark(#FFFFFF,#1A1F27); --yazi:light-dark(#11161D,#ECEFF4);
+  --soluk:light-dark(#505A66,#94A0B0); --cizgi:light-dark(#D2D7DF,#2B3340); --vurgu:light-dark(#14238C,#6EC3E8);
+  --golge:light-dark(rgb(17 22 29/.3),rgb(0 0 0/.55));
   --kenar:clamp(18px,4vw,64px); --bar:102px; --k:1; --sol:clamp(120px,13vw,210px);
 }
 :root:has(>head>meta[name="color-scheme"][content="dark"]){color-scheme:dark}
