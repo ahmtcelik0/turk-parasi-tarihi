@@ -11,11 +11,10 @@ Canlı adres: https://turk-parasi-tarihi.celik.dev
 
 ## Dosyalar
 
-Derleme adımı yoktur, `index.html` herhangi bir yerel sunucuyla açılır (örneğin `python -m http.server`).
+Derleme adımı yoktur, `index.html` herhangi bir yerel sunucuyla açılır (örneğin `python -m http.server`). Para görselleri bu depoda yoktur, canlı sitede görünür.
 
 - `index.html`, `style.css`, `app.js`: sayfa, görünüm ve davranış.
 - `data.js`: devletler ve paralar. Bir betik üretir, elle düzenlenmez.
-- `img/`: her paranın ön (`-a`) ve arka (`-b`) yüzü, `img/k/` küçük boyları.
 - `_headers`, `wrangler.jsonc`, `.assetsignore`: Cloudflare yayın ayarları.
 - `bump.sh`: CSS ve JS bağlantılarındaki sürüm numarasını yeniler.
 
