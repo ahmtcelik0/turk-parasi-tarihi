@@ -4,4 +4,3 @@ CLAUDE.md
 .wrangler/
 node_modules/
 .env*
-img/
