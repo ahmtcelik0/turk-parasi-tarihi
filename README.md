@@ -1,6 +1,6 @@
 # Türk Parasının Tarihi
 
-Bugünkü liradan Göktürk bronzuna 1400 yıl, 57 devlet, 775 para.
+Bugünkü liradan Göktürk bronzuna 1400 yıl, 67 devlet, 846 para.
 
 Canlı adres: https://turk-parasi-tarihi.celik.dev
 

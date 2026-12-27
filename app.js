@@ -43,7 +43,7 @@ function yil(y, L, sekil) {
   return `<li class="yil" id="y${y}"><h3 class="no">${y}${yaklasik(L) ? "<small>dolayları</small>" : ""}</h3><div class="ic">${S.map(([d, H]) => `<div class="grup"><h4>${esc(D[d].a)}</h4>${H.length === 1 ? tekli(H[0]) : [H.filter(p => !p.n), H.filter(p => p.n)].filter(x => x.length).map(x => `<div class="tepsi">${x.sort((a, b) => a.n ? deger(b) - deger(a) : (b.c || 0) - (a.c || 0)).map(kart).join("")}</div>`).join("")}</div>`).join("")}${sekil}</div></li>`;
 }
 // Göktürk'ten Türkiye'ye uzanan çizgi: bozkır, Selçuklu kolu ve bugünkü Türkiye topraklarında kurulan devletler
-const KOL = new Set("gokturk turgis karahan selcuk rum danismend inal artuk hamid ege eretna germiyan mentese burhan karaman candar saruhan karesi aydin karakoyun akkoyun osmanli turkiye".split(" "));
+const KOL = new Set("gokturk uygur turgis karahan selcuk iraksel rum danismend saltuklu mengucek ahlatsah inal artuk hamid ege eretna germiyan mentese burhan karaman candar saruhan karesi aydin karakoyun akkoyun osmanli turkiye".split(" "));
 function ciz() {
   const q = $("#ara").value.trim(), K = q ? ad(q).split(/\s+/) : null, d = $("#devlet").value;
   $("#diger").disabled = !!d;
@@ -79,8 +79,9 @@ document.addEventListener("click", e => { const b = e.target.closest("main [data
 let goz; const dik = matchMedia("(min-width:1000px)");
 function izle() {
   goz?.disconnect(); isaretle(icerik.querySelector(".yuzyil")?.id);
-  goz = new IntersectionObserver(G => { for (const g of G) if (g.isIntersecting) isaretle(g.target.id); }, {rootMargin: "-35% 0px -65% 0px"});
-  icerik.querySelectorAll(".yuzyil").forEach(c => goz.observe(c));
+  const Y = [...icerik.querySelectorAll(".yuzyil")];
+  goz = new IntersectionObserver(() => isaretle((Y.findLast(c => c.getBoundingClientRect().top <= innerHeight * .35) || Y[0])?.id), {rootMargin: "-35% 0px -65% 0px"});
+  Y.forEach(c => goz.observe(c));
 }
 function isaretle(i) {
   const nav = $("#yuzyillar");
